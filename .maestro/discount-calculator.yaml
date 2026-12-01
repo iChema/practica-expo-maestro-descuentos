@@ -1,0 +1,16 @@
+appId: com.ichema.practicaexpomaestro
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: price-input
+- inputText: "250"
+- tapOn:
+    id: discount-input
+- inputText: "10"
+- tapOn:
+    id: screen-title
+- tapOn:
+    id: calculate-button
+- assertVisible: 'Total a pagar: \$225\.00 MXN'
+- takeScreenshot: discount-calculator-result
